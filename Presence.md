@@ -21,6 +21,6 @@ Next I added a vacation input_boolean to mark when we are out on vacation.  I in
 
 Lastly there is "pre-staging" our heating & cooling.  But since this year has us working from home, it accounts for a work-from-home (WFH) mode, as well as whether or not we are here.
 
-![HVAC Prestage](https://github.com/cjramseyer/nodered/blob/master/images/Presence3.JPG)
+![HVAC Prestage](https://github.com/cjramseyer/nodered/blob/master/images/Presence3.jpg)
 
 These are what is currently setup, and can likely be done better than this.  Add your comments to the automation discussion [here](https://github.com/cjramseyer/General/discussions/4).  That is a Q&A discussion board where everyone can ask questions to get answers, or simply share how they have done something.
