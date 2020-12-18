@@ -13,4 +13,4 @@ I modified this recently because it was very sensitive, and marking my away, whe
 
 ![Basic Presence Detection](https://github.com/cjramseyer/nodered/blob/master/images/Presence1.JPG)
 
-
+This is a little more complex than what Rob described, but still the same basic premise.
