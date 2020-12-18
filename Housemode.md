@@ -1,7 +1,7 @@
 This flow represents the "mode" or period of the day in which to operate.
 This is partially time-based, but for the sleep and morning modes, while time limited, driven by certain actions in the house.
 
-Morning is time limited to prevent accidental trigger in the middle of the night.  This turns on a couple basic lights, will trigger the coffee pot to start, etc.  This is "triggered" if someone in the master bedroom turns on the lights, or if the pendant lights in the kitchen (also used in motion control) are triggered either by automation or the switch the daytime part is time driven, but tries to follow sun events, so the time adjusts relatively automatically through out the year
+Morning is time limited to prevent accidental trigger in the middle of the night.  This turns on a couple basic lights, will trigger the coffee pot to start, etc.  This is "triggered" if someone in the master bedroom turns on the lights, or if the pendant lights in the kitchen (also used in motion control) are triggered either by automation or the switch. The daytime parts (day, afternoon, evening, night) are time driven, but try to follow sun events, so the time adjusts relatively automatically through out the year
 
 ![Housemode](https://github.com/cjramseyer/nodered/blob/master/images/Housemode1.jpg)
 
