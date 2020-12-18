@@ -8,7 +8,7 @@ We have lights that turn on and off on a schedule (sort of).  We have holiday li
 1. [Scheduled lighting](https://github.com/cjramseyer/nodered/wiki/Scheduled-Lighting)
 2. [Motion lighting](https://github.com/cjramseyer/nodered/wiki/Motion-Lighting)
 3. [Lighting Displays](https://github.com/cjramseyer/nodered/wiki/Lighting-Displays)
-4. WLED (Not built yet, but working on this one
+4. WLED (Not built yet, but working on it)
 
 - Scheduled lighting is just what it says, lights that are turned on or off on a schedule, with a twist.
 - Motion lighting is self-explanatory.
