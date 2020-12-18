@@ -5,7 +5,7 @@ I, however, had a different idea, and different methods of automating them in No
 
 We have lights that turn on and off on a schedule (sort of).  We have holiday lights that are on/off on a schedule (sort of).  We have motion activated lights.  Lights triggered by other automations.
 
-1. [Scheduled lighting]()
+1. [Scheduled lighting](https://github.com/cjramseyer/nodered/wiki/Scheduled-Lighting)
 2. [Motion lighting]()
 3. [Lighting Displays]()
 4. WLED (Not built yet, but working on this one
