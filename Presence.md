@@ -1,0 +1,16 @@
+This flow was originally based on a YouTube video from [The HookUp](https://www.youtube.com/watch?v=SuoSXVqjyfc&t=692s).
+Rob does videos on different topics, and give good explanations of the why or how he did something.  This is a great place to start.
+
+My flow for presence still uses Rob's concept, but I have four people instead of his two, and I am not using the Wifi, but Google Location Sharing.
+
+So the basic flow for one person is: Person --> detection method --> Status
+
+Example: CJ (me) --> Google Location Sharing (=home), change Home/Away (input_boolean on or off)
+
+I replicate this for each user.  Then this affects another input boolean (occupied) to indicate when the house is occupied by anyone.
+I also added a guest "person" too, just like Rob talks about in his video (House Guests).
+I modified this recently because it was very sensitive, and marking my away, when I was still sitting in my office.  I haven't figure out why, but my flow now includes a delay if I leave, to make sure that I stayed away for more than 5 minutes, before marking me away in the house.
+
+![Basic Presence Detection](https://github.com/cjramseyer/nodered/blob/master/images/Presence1.JPG)
+
+
