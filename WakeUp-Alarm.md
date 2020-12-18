@@ -1,0 +1,18 @@
+I am NOT a morning person.  I would prefer sleeping until 10 or 11 (or noon).  But that is not the way of the world.
+This was inspired by another user who used Node-Red to do a sunrise style alarm clock.  I took that idea and built this for two distinct users, plus a "house" alarm which would do all of the individual alarms.  The flow for each person is the same.  This is currently using Philips Hue lights, but I plan to replace those at some point to eliminate other "hubs" in the house, and have things that have no cloud dependencies.
+
+Shown below is the individual alarm flow. Each person is exactly the same with a set of parameters available in the front end to set the alarm.
+
+![Basic Presence Detection](https://github.com/cjramseyer/nodered/blob/master/images/wakeup2.jpg)
+
+The user can enable the alarm (auto enable option also available using the dropdown (weekdays, weekends, all).  Choose the auto-enable mode too, just the alarm, or the alarm plus radio.  Show when the alarm is active, offers snooze.  The wake time has a default setting(across reboots of HA), but can be set to anytime users chooses.
+
+![WakeUp Frontend](https://github.com/cjramseyer/nodered/blob/master/images/wakeup3.jpg)
+
+The rest of the flow controls auto-enabling the alarms for each user, so they don't forget to turn it on, though whether they want it auto-enabled or not is an option.  There is also the General house wakeup, which will trigger all the individual alarms at a specifc time, based on each users settings.
+
+![WakeUp Frontend](https://github.com/cjramseyer/nodered/blob/master/images/WakeUpAlarn1.JPG)
+
+The lights are under the bed, so one person doesn't disturb the other by lighting up the entire room.  The lights is gradually brighten over about 20 minutes so it is gentle.  If the radio is enabled, the volume is kept low overall, but is also gently increased to a certain point so not to disturb the other person.
+
+I haven't been able to get a slider in the front end to affect the length of time in the backend, but that would be a fantastic upgrade to this flow.
