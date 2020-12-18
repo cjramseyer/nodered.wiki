@@ -8,3 +8,7 @@ Then there is general nightlights such as in the hallway, or kitchen, some of wh
 This also controls room-based nightlights.  For my daughter's room, but only turn it on if she is home.
 
 ![Nightlights](https://github.com/cjramseyer/nodered/blob/master/images/SchedLight2.JPG)
+
+All of these have a dropdown in the front-end that enables them to be overridden by a user.  Turn them on off schedule, turn them off when they should be on.  Disable the automation entirely, or control them manually and bypass the automation.  In case we forget to switch them back to the automatic mode (we did that before I implementa "return-to-auto" feature that will return the lights back to their automated function the next time it cycles.
+
+![Nightlights](https://github.com/cjramseyer/nodered/blob/master/images/return-to-auto.jpg)
