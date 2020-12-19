@@ -2,7 +2,7 @@ I just added a new flow to the mix.  NFC (Near Field Communication or RFID) tags
 
 ![NFC](https://github.com/cjramseyer/nodered/blob/master/images/nfc.jpg)
 
-This flow is brand new (2 days old), so it has some maturing to do and more built into it.  As more tags get added, and different actions are taken based on those tags.
+This flow is relatively new, so it has some maturing to do and more built into it.  As more tags get added, and different actions are taken based on those tags.
 
 There are several solutions if you search for them.  Setting up tags in your phone, creating tags in HA, using HA for the automation, etc.
 I setup the tags in HA since that is really easy using the companion app, and then the automations in Node-Red.  I did this for some really basic reasons.
