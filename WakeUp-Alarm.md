@@ -18,3 +18,6 @@ The lights are under the bed, so one person doesn't disturb the other by lightin
 I haven't been able to get a slider in the front end to affect the length of time in the backend, but that would be a fantastic upgrade to this flow.
 
 Update (12/20/2020): I am testing an update to the WakeUp flow to also add a calendar trigger.
+Below is a sample of the addition to the flow above
+
+![WakeUp Frontend](https://github.com/cjramseyer/nodered/blob/master/images/wakeup4.jpg)
