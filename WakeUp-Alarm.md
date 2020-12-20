@@ -16,3 +16,5 @@ The rest of the flow controls auto-enabling the alarms for each user, so they do
 The lights are under the bed, so one person doesn't disturb the other by lighting up the entire room.  The lights is gradually brighten over about 20 minutes so it is gentle.  If the radio is enabled, the volume is kept low overall, but is also gently increased to a certain point so not to disturb the other person.
 
 I haven't been able to get a slider in the front end to affect the length of time in the backend, but that would be a fantastic upgrade to this flow.
+
+Update (12/20/2020): I am testing an update to the WakeUp flow to also add a calendar trigger.
