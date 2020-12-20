@@ -15,9 +15,9 @@ The rest of the flow controls auto-enabling the alarms for each user, so they do
 
 The lights are under the bed, so one person doesn't disturb the other by lighting up the entire room.  The lights is gradually brighten over about 20 minutes so it is gentle.  If the radio is enabled, the volume is kept low overall, but is also gently increased to a certain point so not to disturb the other person.
 
-I haven't been able to get a slider in the front end to affect the length of time in the backend, but that would be a fantastic upgrade to this flow.
+I haven't been able to get a slider in the front end to affect the length of time in the back-end, but that would be a fantastic upgrade to this flow.  I have been asked about the lights themselves.  I am currently using some Philips Hue lights that I already had.  I will discuss Zigbee use in a separate post, but it may be notice, I don't have any hue nodes in this flow.  That is very deliberate.  I designed it this way because if I change the hue lights to something else such as a Shelly Bulb, or LIFX bulb, then I all should need to change is which entity the turn on/turn off nodes are pointed too and I should not have to redesign the flow.
 
 Update (12/20/2020): I am testing an update to the WakeUp flow to also add a calendar trigger.
-Below is a sample of the addition to the flow above
+Below is a sample of the addition to the flow above.  The intent is to simply change the time of the alarm for the given user with an 'Alarm' entry on their calendar already visible in HA/Node-Red.  I may also add into that piece to the flow that it should also automatically enable the alarm just prior to when it supposed to go off.
 
 ![WakeUp Frontend](https://github.com/cjramseyer/nodered/blob/master/images/wakeup4.png)
