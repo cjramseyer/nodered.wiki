@@ -1,6 +1,6 @@
 In this Wiki, I will detail each Node-Red automation (flow)
 
-- Presence (Presence detection, multiple users using Google Location Sharing)
+- [Presence](https://github.com/cjramseyer/nodered/wiki/Presence) (Presence detection, multiple users using Google Location Sharing)
 - [Vacation](https://github.com/cjramseyer/nodered/wiki/Vacation) (Automatic, semi-irregular lighting schedule)
 - Housemode (Time of day settings and automation driven during different parts of the day)
 - WakeUp Alarm (A per user sunrise based alarm clock supporting dimmable lights, and radio to wakeup gently and naturally)
