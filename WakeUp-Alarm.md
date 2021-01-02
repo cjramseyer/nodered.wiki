@@ -11,7 +11,7 @@ The user can enable the alarm (auto enable option also available using the dropd
 
 The rest of the flow controls auto-enabling the alarms for each user, so they don't forget to turn it on, though whether they want it auto-enabled or not is an option.  There is also the General house wakeup, which will trigger all the individual alarms at a specifc time, based on each users settings.
 
-![WakeUp Frontend](https://github.com/cjramseyer/nodered/blob/master/images/WakeUpAlarm1.JPG)
+![WakeUp Auto and House](https://github.com/cjramseyer/nodered/blob/master/images/WakeUpAlarn1.JPG)
 
 The lights are under the bed, so one person doesn't disturb the other by lighting up the entire room.  The lights is gradually brighten over about 20 minutes so it is gentle.  If the radio is enabled, the volume is kept low overall, but is also gently increased to a certain point so not to disturb the other person.
 
