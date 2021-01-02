@@ -7,4 +7,4 @@ Morning is time limited to prevent accidental trigger in the middle of the night
 
 The automations for the different times of day are also in the flow.  There are things that will trigger "sleep" mode, such as turning off the master bedroom lights, which come on in the evening so we are not walking into a dark room, but only if it is after 11pm.  The Mode switch just triggers different items depending on which House mode is selected.
 
-![Housemode](https://github.com/cjramseyer/nodered/blob/master/images/Housemode2.jpg)
+![Housemode2](https://github.com/cjramseyer/nodered/blob/master/images/Housemode2.jpg)
