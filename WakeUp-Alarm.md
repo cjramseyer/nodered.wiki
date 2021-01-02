@@ -20,6 +20,4 @@ I haven't been able to get a slider in the front end to affect the length of tim
 I am currently using some Philips Hue lights that I already had.  I will discuss Zigbee use in a separate post, but it may be notice, I don't have any hue nodes in this flow.  That is very deliberate.  I designed it this way because if I change the hue lights to something else such as a Shelly Bulb, or LIFX bulb, then I all should need to change is which entity the turn on/turn off nodes are pointed too and I should not have to redesign the flow.
 
 Update (12/20/2020): I am testing an update to the WakeUp flow to also add a calendar trigger.
-Below is a sample of the addition to the flow above.  The intent is to simply change the time of the alarm for the given user with an 'Alarm' entry on their calendar already visible in HA/Node-Red.  I may also add into that piece to the flow that it should also automatically enable the alarm just prior to when it supposed to go off.
-
-![WakeUp Frontend](https://github.com/cjramseyer/nodered/blob/master/images/wakeup4.png)
+This is included in the individual alarm flow, and will change the wakeup time if the person creates an 'Alarm' entry on their google based calendar, that will override the time set in the FrontEnd in Home Assistant.  To prevent causing in issue by creating that calendar entry before the day it is scheduled for, the alarm time won't actually change until the clendar date for that specific alarm.
