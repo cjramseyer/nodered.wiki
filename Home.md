@@ -10,6 +10,7 @@ In this Wiki, I will detail each Node-Red automation (flow)
 - Motion Lighting (Trigger lights with motion and include timer to turn them off when motion is done)
 - Lighting displays (Different light displays setup for different holidays or celebrations)
 - HVAC (Control our comfort and track HVAC filter use)
+  - +Comfort (New project to add dashboard, and comfort control "intelligence" for individual spaces, i.e. Office, Cave, Bedroom, etc.)
 - System (Monitor device status, batteries, and test voice announcements)
 
 Check out my General [wiki](https://github.com/cjramseyer/General/wiki) and [discussion](https://github.com/cjramseyer/General/discussions)
