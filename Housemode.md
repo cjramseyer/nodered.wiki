@@ -8,3 +8,5 @@ Morning is time limited to prevent accidental trigger in the middle of the night
 The automations for the different times of day are also in the flow.  There are things that will trigger "sleep" mode, such as turning off the master bedroom lights, which come on in the evening so we are not walking into a dark room, but only if it is after 11pm.  The Mode switch just triggers different items depending on which House mode is selected.
 
 ![Housemode2](https://github.com/cjramseyer/nodered/blob/master/images/Housemode2.jpg)
+
+February updates: The flow has been improved to observe different times for the morning housemode on weekends versus weekdays.  Additional triggers are still needed including other motion sensors.  So still work in progress.  I left the trigger coffee item in here, just need to find/make a "smart" coffee pot.  Always on the look out.  Another NodeMCU perhaps?
