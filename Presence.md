@@ -20,6 +20,6 @@ This takes care of my 4 people, but this also allows me to have as many people a
 I moved the vacation flow to be separate since I plan to update it and I expect it to be more complex.
 Lastly there is "pre-staging" our heating & cooling.  But since this year has us working from home, it accounts for a work-from-home (WFH) mode, as well as whether or not we are here.  This pre-stage only runs during the work week, since we would be home at different time and more often on the weekends.
 
-![End-of-Day Prestage](https://github.com/cjramseyer/nodered/blob/master/images/Presence2.jpg)
+![End-of-Day Prestage](https://github.com/cjramseyer/nodered/blob/master/images/presenc2.jpg)
 
 These are what is currently setup, and can likely be done better than this.  Add your comments to the automation discussion [here](https://github.com/cjramseyer/General/discussions/4).  That is a Q&A discussion board where everyone can ask questions to get answers, or simply share how they have done something.
