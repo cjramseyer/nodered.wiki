@@ -6,7 +6,9 @@ Being at home, we need some lights on in the morning, and the heat turned up so 
 
 This is a complex automation.  It can be triggered right inside node-red for troubleshooting or maintenance, the lights are specific to each of us.  If the automatic function is disabled, it is returned to automatic for us in case we forget.
 
-![Housemode](https://github.com/cjramseyer/nodered/blob/master/images/wfh.jpg)
+![Work-from-Home](https://github.com/cjramseyer/nodered/blob/master/images/wfh1.jpg)
+
+![Work-from-Home](https://github.com/cjramseyer/nodered/blob/master/images/wfh2.jpg)
 
 Update (12/18/2020): I updated the flow and adjusted the WFH time (7a to 6p) to 7a to 5p.  At 5pm the WFH function itself will be disabled, but the auxiliary light will be left on, but at reduce brightness.  This will be an indicator that its the end of the day and it's important to "work-to-live" not "live-to-work".  It's important to me to have a healthy lifestyle.  I enjoy what I do, and I love to solve challenges, but I don't need to work all the time.
 
