@@ -17,3 +17,5 @@ Update 01/02/2021: This flow has been updated further and remains in progress.  
 This is due to have more added to it as I enable more of the house with smart devices.  This automation also looks at a google calendar for each person so that the WFH automations (turning lights on, etc.), the things that specifically ahppen because we are working from home (instead of just being home during the day) don't go off.  Like lights that get turned on @ 7am because that is when we normally get in the office.  If we are home and off on a Tuesday, for example, don't turn on the office light @ 7am.  This also accounts for holidays
 
 I plan to tie this in with the alarm function too, so the alarm can trigger WFH actions on the appropriate days.
+
+Update 02/07/2021: Further updates have added a "busy" light which is set to turn red in one office when the other person is in a meeting, on the phone, doing a presentation.  This is manual at the moment, but working on ways to detect the various busy modes to automate it.
