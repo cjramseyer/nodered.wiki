@@ -11,7 +11,7 @@ I replicate this for each user.  Then this affects another input boolean (occupi
 I also added a guest "person" too, just like Rob talks about in his video (House Guests).
 I modified this recently because it was very sensitive, and marking me away, when I was still sitting in my office.  I haven't figure out why, but my flow now includes a delay if I leave, to make sure that each person has been away for at least 5 minutes, before marking them away in the house.
 
-![Basic Presence Detection](https://github.com/cjramseyer/nodered/blob/master/images/Presence1.jpg)
+![Individual Presence Detection](https://github.com/cjramseyer/nodered/blob/master/images/presence1.jpg)
 
 Originally, since I had more than two people compared to the example in Rob's video, I had a lot of current state nodes flowing into one another.
 I recently change that to an HA group and just use the current state on the HA group instead of individuals.  If anyone is "home" then the group is on blocking the flow so the Home Occupied input boolean remains 'on' until everyone has left.
