@@ -8,7 +8,7 @@ Shown below is the individual alarm flow. Each person is exactly the same with a
 
 The user can enable the alarm (auto enable option also available using the dropdown (weekdays, weekends, all).  Choose the auto-enable mode too, just the alarm, or the alarm plus radio.  Show when the alarm is active, offers snooze.  The wake time has a default setting(across reboots of HA), but can be set to anytime users chooses.
 
-![WakeUp Frontend](https://github.com/cjramseyer/nodered/blob/master/images/WakeUpAlarn3.JPG)
+![WakeUp Frontend](https://github.com/cjramseyer/nodered/blob/master/images/wakeup-frontend.jpg)
 
 The rest of the flow controls auto-enabling the alarms for each user, so they don't forget to turn it on, though whether they want it auto-enabled or not is an option.  There is also the General house wakeup, which will trigger all the individual alarms at a specifc time, based on each users settings.
 
