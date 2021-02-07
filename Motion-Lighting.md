@@ -1,7 +1,7 @@
 This is just a simple flow since I haven't yet added many motion sensors.  Just one so far out in the Kitchen.
 Rather than leaving a light on all night, if one of us gets up to go to the kitchen in the middle off the night, turn on the kitchen pendants.
 
-![Motion](https://github.com/cjramseyer/nodered/blob/master/images/motion.jpg)
+![Motion](https://github.com/cjramseyer/nodered/blob/master/images/motionlights.jpg)
 
 Triggering the lights to turn on when there is motion detected was very easy.  I use a NodeMCU with a ir motion sensor (I use the [BruhAutomation Multisensor](https://www.youtube.com/watch?v=jpjfVc-9IrQ&t=699s) design) and turn on the Kitchen pendant lights.  I had originally setup both a shelly switch, AND Philips Hue bulbs, to have both manually operated switch, and be able to dim the lights.  That did not work well.  I have regular LED builbs in the pendants now and just turn the shelly on/off.
 
