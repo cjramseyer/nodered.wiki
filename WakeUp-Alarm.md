@@ -3,7 +3,8 @@ This was inspired by another user who used Node-Red to do a sunrise style alarm 
 
 Shown below is the individual alarm flow. Each person is exactly the same with a set of parameters available in the front end to set the alarm.
 
-![WakeUp Individual](https://github.com/cjramseyer/nodered/blob/master/images/WakeUpAlarn2.JPG)
+![WakeUp Individual](https://github.com/cjramseyer/nodered/blob/master/images/wakeupalarm2.jpg)
+![WakeUp Individual](https://github.com/cjramseyer/nodered/blob/master/images/wakeupalarm3.jpg)
 
 The user can enable the alarm (auto enable option also available using the dropdown (weekdays, weekends, all).  Choose the auto-enable mode too, just the alarm, or the alarm plus radio.  Show when the alarm is active, offers snooze.  The wake time has a default setting(across reboots of HA), but can be set to anytime users chooses.
 
@@ -11,7 +12,7 @@ The user can enable the alarm (auto enable option also available using the dropd
 
 The rest of the flow controls auto-enabling the alarms for each user, so they don't forget to turn it on, though whether they want it auto-enabled or not is an option.  There is also the General house wakeup, which will trigger all the individual alarms at a specifc time, based on each users settings.
 
-![WakeUp Auto and House](https://github.com/cjramseyer/nodered/blob/master/images/WakeUpAlarn1.JPG)
+![WakeUp Auto and House](https://github.com/cjramseyer/nodered/blob/master/images/wakeupalarm1.jpg)
 
 The lights are under the bed, so one person doesn't disturb the other by lighting up the entire room.  The lights is gradually brighten over about 20 minutes so it is gentle.  If the radio is enabled, the volume is kept low overall, but is also gently increased to a certain point so not to disturb the other person.
 
