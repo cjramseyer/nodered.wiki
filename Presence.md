@@ -1,15 +1,16 @@
 This flow was originally based on a YouTube video from [The HookUp](https://www.youtube.com/watch?v=SuoSXVqjyfc&t=692s).
 Rob does videos on different topics, and gives good explanations of the why or how he did something.  This is a great place to start.
 
-My flow for presence still uses Rob's concept, but I have four people instead of his two, and I am not using the Wifi, but Google Location Sharing.
+My flow for presence still uses Rob's concept, but I have four people instead of his two, and I am not using Wifi for presence, instead using Google Location Sharing.
 
-So the basic flow for one person is: Person --> detection method --> Status
+So the basic flow for one person is: Person (person entity with device trackers attached like mobile phone) --> Home/Away (switch) --> Neighboardhood (switch) --> Status
 
 Example: CJ (me) --> Google Location Sharing (=home), change Home/Away (input_boolean on or off)
 
 I replicate this for each user.  Then this affects another input boolean (occupied) to indicate when the house is occupied by anyone.
 I also added a guest "person" too, just like Rob talks about in his video (House Guests).
-I modified this recently because it was very sensitive, and marking me away, when I was still sitting in my office.  I haven't figure out why, but my flow now includes a delay if I leave, to make sure that each person has been away for at least 5 minutes, before marking them away in the house.
+I modified this flow slightly to have a delay of 3 minutes when someone is both 'away' and NOT in 'neighborhood' before being marked away.
+When someone (who is tracked), is in the neighborhood, but not yet home, certain automations will start to fire.  This accounts for any delay that might occur in updates to HA.  Google Location sharing (for me), was the fastest at determining home versus away.  Faster than the HA companion app, and since I tend to disable wifi when not home to save battery, I don't use wifi for presence at home either
 
 ![Individual Presence Detection](https://github.com/cjramseyer/nodered/blob/master/images/presence1.jpg)
 
@@ -17,9 +18,13 @@ Originally, since I had more than two people compared to the example in Rob's vi
 I recently change that to an HA group and just use the current state on the HA group instead of individuals.  If anyone is "home" then the group is on blocking the flow so the Home Occupied input boolean remains 'on' until everyone has left.
 This takes care of my 4 people, but this also allows me to have as many people as I want now and add/remove any given individual should anything change.
 
-I moved the vacation flow to be separate since I plan to update it and I expect it to be more complex.
-Lastly there is "pre-staging" our heating & cooling.  But since this year has us working from home, it accounts for a work-from-home (WFH) mode, as well as whether or not we are here.  This pre-stage only runs during the work week, since we would be home at different time and more often on the weekends.
-
 ![End-of-Day Prestage](https://github.com/cjramseyer/nodered/blob/master/images/presenc2.jpg)
 
-These are what is currently setup, and can likely be done better than this.  Add your comments to the automation discussion [here](https://github.com/cjramseyer/General/discussions/4).  That is a Q&A discussion board where everyone can ask questions to get answers, or simply share how they have done something.
+Consideration while building this:
+
+- Flow works for any number of people (I can add/remove an individual from this at anytime)
+- Requires nothing to be installed on a user device in order to function (I didn't want to have to install the HA app on my kids phones)
+- Not dependent on wifi being on
+- Works for more than just 'home'
+
+These are what is currently setup, and can likely be done better than this.  Add your comments to the automation discussion [here](https://github.com/cjramseyer/General/discussions/4).  I welcome questions, comments, and suggestions on way to improve this.
