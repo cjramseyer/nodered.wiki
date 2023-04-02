@@ -22,3 +22,7 @@ Lastly is the automated filter monitoring.  This keeps track of the amount of ti
 ![Climate4](https://github.com/cjramseyer/nodered/blob/master/images/climate4.jpg)
 
 Our HVAC system is due to be replaced soon, so this will need some updates depending on the system we get installed.  I also plan to install a heated floor system, which will help keep the house more comfortable, and be able to be more targeted to certain rooms.
+
+This is the frontend of the filter tracking:
+
+![Filter](https://github.com/cjramseyer/nodered/blob/master/images/filter.jpg)
