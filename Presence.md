@@ -18,7 +18,11 @@ Originally, since I had more than two people compared to the example in Rob's vi
 I recently change that to an HA group and just use the current state on the HA group instead of individuals.  If anyone is "home" then the group is on blocking the flow so the Home Occupied input boolean remains 'on' until everyone has left.
 This takes care of my 4 people, but this also allows me to have as many people as I want now and add/remove any given individual should anything change.
 
-![End-of-Day Prestage](https://github.com/cjramseyer/nodered/blob/master/images/presenc2.jpg)
+![Home/Away and Vacation mode](https://github.com/cjramseyer/nodered/blob/master/images/presence2.jpg)
+
+Work-in-progress
+![Room presence 1](https://github.com/cjramseyer/nodered/blob/master/images/presence3.jpg)
+![Room presence 2](https://github.com/cjramseyer/nodered/blob/master/images/presence4.jpg)
 
 Consideration while building this:
 
